@@ -20517,6 +20517,26 @@
         "MP": 8.0,
         "SD": 16.7
       }
+    },
+    {
+      "externalKey": "infostat-2026-12-03",
+      "pollsterCode": "infostat",
+      "fieldStart": "2026-11-25",
+      "fieldEnd": "2026-12-02",
+      "publishedAt": "2026-12-03",
+      "sampleSize": 1740,
+      "sourceUrl": "https://github.com/MansMeg/SwedishPolls",
+      "sourceCitation": "Infostat, fältperiod 2026-11-25–2026-12-02 (via SwedishPolls)",
+      "results": {
+        "M": 25.9,
+        "L": 3.2,
+        "C": 3.6,
+        "KD": 5.4,
+        "S": 26.0,
+        "V": 8.6,
+        "MP": 8.4,
+        "SD": 18.0
+      }
     }
   ]
 }
