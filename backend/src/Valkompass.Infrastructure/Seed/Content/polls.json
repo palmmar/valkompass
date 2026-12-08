@@ -20537,6 +20537,26 @@
         "MP": 8.4,
         "SD": 18.0
       }
+    },
+    {
+      "externalKey": "novus-2026-12-08",
+      "pollsterCode": "novus",
+      "fieldStart": "2026-12-01",
+      "fieldEnd": "2026-12-06",
+      "publishedAt": "2026-12-08",
+      "sampleSize": 2239,
+      "sourceUrl": "https://github.com/MansMeg/SwedishPolls",
+      "sourceCitation": "Novus, fältperiod 2026-12-01–2026-12-06 (via SwedishPolls)",
+      "results": {
+        "M": 25.8,
+        "L": 3.5,
+        "C": 4.5,
+        "KD": 5.2,
+        "S": 24.4,
+        "V": 7.6,
+        "MP": 8.9,
+        "SD": 18.9
+      }
     }
   ]
 }
