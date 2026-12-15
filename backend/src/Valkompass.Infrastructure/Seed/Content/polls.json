@@ -20557,6 +20557,46 @@
         "MP": 8.9,
         "SD": 18.9
       }
+    },
+    {
+      "externalKey": "ipsos-2026-12-15",
+      "pollsterCode": "ipsos",
+      "fieldStart": "2026-12-01",
+      "fieldEnd": "2026-12-14",
+      "publishedAt": "2026-12-15",
+      "sampleSize": 1726,
+      "sourceUrl": "https://github.com/MansMeg/SwedishPolls",
+      "sourceCitation": "Ipsos, fältperiod 2026-12-01–2026-12-14 (via SwedishPolls)",
+      "results": {
+        "M": 24.0,
+        "L": 3.0,
+        "C": 4.0,
+        "KD": 5.0,
+        "S": 27.0,
+        "V": 8.0,
+        "MP": 8.0,
+        "SD": 19.0
+      }
+    },
+    {
+      "externalKey": "sifo-2026-12-15",
+      "pollsterCode": "sifo",
+      "fieldStart": "2026-11-30",
+      "fieldEnd": "2026-12-13",
+      "publishedAt": "2026-12-15",
+      "sampleSize": 3048,
+      "sourceUrl": "https://github.com/MansMeg/SwedishPolls",
+      "sourceCitation": "Sifo, fältperiod 2026-11-30–2026-12-13 (via SwedishPolls)",
+      "results": {
+        "M": 24.4,
+        "L": 3.3,
+        "C": 3.6,
+        "KD": 5.8,
+        "S": 26.1,
+        "V": 8.9,
+        "MP": 8.4,
+        "SD": 18.2
+      }
     }
   ]
 }
