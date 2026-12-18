@@ -20597,6 +20597,26 @@
         "MP": 8.4,
         "SD": 18.2
       }
+    },
+    {
+      "externalKey": "demoskop-2026-12-17",
+      "pollsterCode": "demoskop",
+      "fieldStart": "2026-12-08",
+      "fieldEnd": "2026-12-15",
+      "publishedAt": "2026-12-17",
+      "sampleSize": 2261,
+      "sourceUrl": "https://github.com/MansMeg/SwedishPolls",
+      "sourceCitation": "Demoskop, fältperiod 2026-12-08–2026-12-15 (via SwedishPolls)",
+      "results": {
+        "M": 27.0,
+        "L": 2.6,
+        "C": 3.5,
+        "KD": 5.8,
+        "S": 25.9,
+        "V": 8.3,
+        "MP": 8.2,
+        "SD": 17.3
+      }
     }
   ]
 }
