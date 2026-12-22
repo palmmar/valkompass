@@ -20617,6 +20617,26 @@
         "MP": 8.2,
         "SD": 17.3
       }
+    },
+    {
+      "externalKey": "sentio-2026-12-19",
+      "pollsterCode": "sentio",
+      "fieldStart": "2026-12-11",
+      "fieldEnd": "2026-12-16",
+      "publishedAt": "2026-12-19",
+      "sampleSize": 835,
+      "sourceUrl": "https://github.com/MansMeg/SwedishPolls",
+      "sourceCitation": "Sentio, fältperiod 2026-12-11–2026-12-16 (via SwedishPolls)",
+      "results": {
+        "M": 22.1,
+        "L": 3.6,
+        "C": 3.3,
+        "KD": 5.5,
+        "S": 26.6,
+        "V": 9.1,
+        "MP": 8.9,
+        "SD": 19.6
+      }
     }
   ]
 }
